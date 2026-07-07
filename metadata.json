@@ -1,0 +1,6 @@
+{
+  "name": "Anime Premium Store",
+  "description": "Una tienda online de lujo y exposición de coleccionistas dedicada a figuras premium, estatuas de gama alta, mangas y posters exclusivos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

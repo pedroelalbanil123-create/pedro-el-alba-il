@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,900;1,400;1,900&family=Noto+Sans+JP:wght@300;400;500;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", "Noto Sans JP", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Inter", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-gold-50: #fbf8eb;
+  --color-gold-100: #f5edd0;
+  --color-gold-200: #ead89f;
+  --color-gold-300: #dcbe67;
+  --color-gold-400: #D4AF37;
+  --color-gold-500: #C58D2B;
+  --color-gold-600: #A76F20;
+  --color-gold-700: #86521b;
+  --color-gold-800: #6d421a;
+  --color-gold-900: #5c3719;
+  --color-gold-950: #351d0c;
+  
+  --color-electric-blue: #00e5ff;
+  --color-neon-purple: #bd00ff;
+  --color-deep-dark: #0b0b0b;
+}
+
+/* Elegant Dark Class Utilities */
+.glass-nav {
+  background: rgba(11, 11, 11, 0.8);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.hero-glow {
+  background: radial-gradient(circle at 50% 50%, rgba(0, 229, 255, 0.1) 0%, transparent 70%);
+}
+
+.product-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: all 0.3s ease;
+}
+
+.product-card:hover {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(0, 229, 255, 0.3);
+  box-shadow: 0 10px 30px -15px rgba(0, 229, 255, 0.2);
+}
+
+.gold-accent {
+  color: #D4AF37;
+}
+
+.japanese-text {
+  writing-mode: vertical-rl;
+  font-size: 0.75rem;
+  letter-spacing: 0.5em;
+  opacity: 0.3;
+}
+
+.badge-exclusive {
+  background: linear-gradient(135deg, #D4AF37 0%, #B8860B 100%);
+  color: #000000;
+}
+
+::selection {
+  background-color: #00e5ff;
+  color: #000000;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0b0b0b;
+}
+::-webkit-scrollbar-thumb {
+  background: #D4AF37;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #C58D2B;
+}
+
+body {
+  background-color: #0b0b0b;
+  color: #f3f4f6;
+  font-family: var(--font-sans);
+}
+
